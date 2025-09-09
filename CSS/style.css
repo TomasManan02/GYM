@@ -1,0 +1,451 @@
+/* font page*/
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    text-transform: capitalize;
+    font-family: "Permanent Marker", cursive;   
+}
+
+a{
+    text-decoration: none;
+    color: #FFFF;
+}
+
+ul{
+    list-style: none;
+}
+/* spans in page */
+span{
+    font-family: "Archivo Black", sans-serif;
+    color: rgb(195, 64, 64);
+}
+
+/* buttons in page */
+button{
+    padding: 10px 20px;
+    background: rgb(48, 142, 142);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.5s ease-in-out;
+    position: relative;
+    left: 40%;
+    margin-top: 30px;
+    cursor: pointer;
+}
+button:hover{
+    transform: scale(0.95);
+}
+
+/* header */
+header{
+    z-index: 1000;
+    background-color: rgba(12, 18, 35, 0.803);
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+/* header navbar */
+header #navbar{
+    color: #ffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    transition: all 0.3s ease-in-out;
+}
+
+#Bar{
+    display: none;
+}
+
+/* header navbar */
+header #sidbar{
+    display: none;
+    padding: 20px 10px;
+    background-color: rgba(12, 18, 35, 0.934);
+    width: 100%;
+    height: 80vh;
+    right: 0%;
+    top: 0%;
+    position: absolute;
+    font-size: 22px;
+    color: #ffff;
+    transition: all 0.3s ease-in-out;
+}
+
+header #sidbar ul li{
+    text-align: center;
+    width: 100%;
+    padding-block: 10px;
+    margin-bottom: 20px;
+}
+header #sidbar ul li:hover{
+    background-color: rgb(61, 177, 177);
+}
+
+#Sid{
+    position: relative;
+    margin-bottom: 30px;
+}
+
+
+.logo{
+    user-select: none;
+    text-align: center;
+}
+.logo i{
+    font-size: 28px;
+}
+.logo h1{
+    color: aqua;
+}
+
+header #navbar ul{
+    display: flex;
+}
+
+header #navbar ul li a{
+    padding: 10px 15px;
+    font-size: 20px;
+    transition: all 0.5s ease-in-out;
+}
+header #navbar ul li a:hover{
+    background-color: rgb(48, 142, 142);
+    border-radius: 10px;
+}
+
+/* home */
+#home{
+    height: 100vh;
+    background: url(../Imges/home.jpeg)no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode:  overlay; 
+    transition: all 0.3s ease-in-out;
+}
+
+#home h1{
+    text-align: center;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 30px;
+    color: #FFF;
+    width: 65%;
+    border-radius: 10px;
+    text-shadow: 0 0 5px black;
+    position: relative;
+    left: 22%;
+}
+
+/* about us */
+#about{
+    background: #E0E0E0;
+    padding: 30px 100px;
+    transition: all 0.3s ease-in-out;
+}
+
+#about h1,
+#blog h1,
+#programs h1,
+#trainers h1{
+    font-size: 30px;
+    text-align: center;
+    padding: 30px 0;
+    font-family: "Archivo Black", sans-serif;
+}
+
+#about .row{
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+    gap: 2rem;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+#about .row .content_about :nth-child(1){
+    margin-bottom: 20px;
+}
+
+#about .row .img_about img{
+    width: 100%;
+    height: 80%;
+}
+
+/* blog */
+#blog{
+    height: 60vh;
+    background: url(../Imges/background_blog.jpeg)center/cover no-repeat ;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+#blog .text{
+    width: 70%;
+    text-align: center;
+    position: relative;
+}
+
+#blog .text button{
+    position: absolute;
+}
+
+/* programs */
+#programs{
+    padding: 30px 100px;
+    transition: all 0.3s ease-in-out;
+}
+
+#programs .row{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+}
+
+#programs .row .item{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#programs .row .item i{
+    font-size: 46px;
+    color: rgb(48, 142, 142);
+}
+
+#programs .row .item h4{
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 10px
+}
+
+#programs .row .item p,
+.item .text_item p{
+    font-size: 14px;
+}
+
+/* trainers */
+#trainers{
+    background-color: #E0E0E0;
+    padding: 30px 80px;
+    transition: all 0.3s ease-in-out;
+}
+
+#trainers .row{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3,1fr);
+}
+
+#trainers .row .item{
+    width: 100%;
+    border-radius: 5px;
+    background-color: #FFFF;
+    transition: all 0.5s ease-in-out;
+}
+#trainers .row .item:hover{
+    transform: scale(1.050);
+    box-shadow: 0 0 20px #484646;
+}
+
+#trainers .row .item img{
+    width: 100%;
+    height: 50%;
+    border-start-start-radius: 5px;
+    border-top-right-radius: 5px;
+}
+#trainers .row .item .text_item{
+    padding: 10px;
+}
+
+.item .text_item h3{
+    padding-block: 5px;
+}
+
+/* contact */
+#contact{
+    background-color: rgb(73, 224, 224);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    transition: all 0.3s ease-in-out;
+}
+
+#contact form{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+#contact form input,
+#contact form textarea{
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    
+}
+#contact form button{
+    margin-top: 0px;
+    left: 0;
+    font-size: 24px;
+    cursor: pointer;
+}
+iframe{
+    margin: 5px;
+    width: 95%;
+    height: 95%;
+}
+
+/* footer */
+footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: rgb(18, 27, 53);
+    color: #FFFF;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+footer a{
+    color: rgb(73, 224, 224);
+}
+
+footer .media i{
+    font-size: 24px;
+    transition: all 0.5s ease-in-out;
+}
+footer .media i:hover{
+    transform: scale(0.80);
+    color: rgb(82, 168, 168);
+}
+
+
+/* Responsive */
+
+@media(max-width:1000px) {
+    #home{
+        height: 80vh;
+    }
+}
+
+@media(max-width:900px) {
+    #about .row .content_about p{
+        font-size: 14px;
+    }
+}
+
+@media(max-width:850px) {
+
+    header #navbar{
+        width: 85%;
+    }
+    header #navbar ul li a{
+        padding: 10px;
+    }
+
+    #programs .row{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:730px){
+    header #navbar ul li a{
+        display: none;
+    }
+
+    header #navbar i{
+        display: block;
+        font-size: 24px;
+    }
+    
+    #about .row{
+        grid-template-columns: 1fr;
+    }
+
+    #trainers .row{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #blog{
+        align-items: start;
+    }
+    #blog button{
+        left: 30%;   
+    }
+}
+
+@media(max-width:580px){
+
+    #blog{
+        height: 40vh;
+    }
+
+    #programs .row{
+        grid-template-columns: 1fr;
+    }
+    #trainers .row{
+        grid-template-columns: 1fr;
+    }
+    .item .text_item h3{
+        font-size: 26px;
+    }
+    .item .text_item p{
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    #contact{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width:470px){
+    #home{
+        left: 30%;
+    }
+    
+    #about,
+    #programs,
+    #trainers{
+         padding: 30px 50px;
+    }
+    #home h1,
+    #about h1,
+    #blog h1,
+    #programs h1,
+    #trainers h1{
+        font-size: 20px;
+    }
+    
+    #about .row .content_about p{
+        font-size: 14px;
+        width: 100%;
+    }
+
+    #blog{
+        height: 50vh;
+    }
+    #blog p{
+        font-size: 14px;
+    }
+}
